@@ -1,0 +1,13 @@
+motor,environment,result,fault,rounds,time_ms,up90_ms,down90_ms,load_drop,load_recover_ms,first_up_ms,first_down_ms,first_drop,first_recover_ms,first_score,best_score,light_gains_up_ms,light_gains_down_ms,light_gains_drop,light_gains_recover_ms,step_reps,left_forward_up_mean_x100,min_x100,max_x100,up_peak,down_dip,reverse_up90_ms,reverse_down90_ms,reverse_up_peak,reverse_down_dip
+fast_weak,light,PASS,0,4,90016,56,104,8,352,56,104,8,352,171,171,56,104,8,352,3,112,112,112,1,1,48,96,1,1
+fast_weak,laden,FAIL,16,2,50528,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,120,168,10,456,3,153,150,155,-1,-1,-1,-1,-1,-1
+fast_weak,lowV_laden,FAIL,16,1,41776,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,144,184,10,496,3,184,183,186,-1,-1,-1,-1,-1,-1
+fast_weak,heavy_delay,FAIL,16,1,30096,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,168,248,10,-1,3,267,267,267,-1,-1,-1,-1,-1,-1
+medium,light,PASS,0,3,68296,16,16,2,0,16,16,2,0,66,66,16,16,2,0,3,60,57,62,1,1,16,16,1,1
+medium,laden,PASS,0,4,82264,40,40,3,88,40,40,3,88,121,121,40,40,3,64,3,99,98,100,1,1,40,40,1,1
+medium,lowV_laden,PASS,0,4,82256,40,40,3,88,40,40,3,88,101,101,48,40,3,72,3,98,98,98,1,1,40,40,1,1
+medium,heavy_delay,PASS,0,5,97928,64,64,4,224,64,64,4,224,144,144,80,64,5,144,3,172,171,174,1,1,64,64,1,1
+high_ratio,light,PASS,0,3,67864,16,16,1,0,16,16,1,0,40,40,16,16,1,0,3,67,67,67,1,2,16,16,1,2
+high_ratio,laden,PASS,0,4,80528,32,24,1,0,32,24,1,0,71,71,32,24,1,0,3,62,62,62,1,2,32,24,1,2
+high_ratio,lowV_laden,PASS,0,4,80648,48,24,1,0,48,24,1,0,94,94,48,24,1,0,3,110,110,110,0,2,48,24,0,2
+high_ratio,heavy_delay,PASS,0,5,93560,72,40,2,0,72,40,2,0,116,116,72,40,2,0,3,121,121,121,1,2,64,40,1,2
